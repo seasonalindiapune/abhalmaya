@@ -1,0 +1,9 @@
+{
+  "name": "abhalmaya-ngo-portal",
+  "version": "2.0.0",
+  "description": "Abhalmaya NGO Management & Donor Transparency Portal with Mobile OTP Login, UPI Donations, RBAC Admin Console, and Google Drive DB Sync",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
